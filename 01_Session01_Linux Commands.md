@@ -1,4 +1,3 @@
-
 mkdir demo
 ls
 cd demo
